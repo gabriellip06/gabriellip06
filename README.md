@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Gabrielli Pereira  
 
-<!--
-**gabriellip06/gabriellip06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Finalizando o curso técnico em **Eletrotécnica**  
+💻 Estudante de **Análise e Desenvolvimento de Sistemas**  
+🌱 Atualmente aprendendo programação, banco de dados e desenvolvimento de sistemas  
+🚀 Buscando oportunidades para aplicar meus conhecimentos e crescer na área de tecnologia  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas  
+- Linguagens: `Python`, `JavaScript`, `SQL`, `HTML`, `CSS`  
+- Ferramentas: `Git & GitHub`, `VS Code`  
+- Interesse em aprender mais sobre: `Banco de Dados`, `Análise de Dados`, `Automação`  
+
+---
+
+## 📌 Projetos em Destaque  
+🔹 [Projeto Exemplo](#) – descrição simples (adicione quando tiver projetos publicados)  
+🔹 [Outro Projeto](#) – descrição simples  
+
+---
+
+## 📫 Como me encontrar  
+📍 [LinkedIn](https://www.linkedin.com/in/gabrielli-pereira-342323253/)  
+📧 Email: **gabriellipereira527@gmail.com**  
+
