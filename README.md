@@ -15,8 +15,7 @@
 ---
 
 ## 📌 Projetos em Destaque  
-🔹 [Projeto Exemplo](#) – descrição simples (adicione quando tiver projetos publicados)  
-🔹 [Outro Projeto](#) – descrição simples  
+🔹 [Lista de Tarefas em Python](https://github.com/gabriellip06/lista-tarefas-python) – Mini sistema de To-Do List permitindo adicionar, visualizar e remover tarefas, ideal para prática de lógica de programação.
 
 ---
 
