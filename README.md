@@ -21,6 +21,6 @@
 ---
 
 ## 📫 Como me encontrar  
-📍 [LinkedIn](https://www.linkedin.com/in/gabrielli-pereira-342323253/)  
+📍 [LinkedIn  ](https://www.linkedin.com/in/gabrielli-pereira-342323253/)  
 📧 Email: **gabriellipereira527@gmail.com**  
 
