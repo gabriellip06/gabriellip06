@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou a Gabrielli Pereira  
 
-🎓 Finalizando o curso técnico em **Eletrotécnica**  
+🎓 Técnica em **Eletrotécnica**  
 💻 Estudante de **Análise e Desenvolvimento de Sistemas**  
 🌱 Atualmente aprendendo programação, banco de dados e desenvolvimento de sistemas  
 🚀 Buscando oportunidades para aplicar meus conhecimentos e crescer na área de tecnologia  
